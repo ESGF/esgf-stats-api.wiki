@@ -9,16 +9,19 @@ Welcome to the esgf-stats-api wiki!
 <p>An extension of the esgcet database was required to properly catalog a huge collection of data and to extract relevant and reliable information to be used as solid support for decision-makers. To this purpose, the data warehouse, supporting the Information Provider, includes not only logging information but also project-specific metadata, geolocation of the clients, status of the published datasets and so on.</p>
 <h3>ESGF Stats API</h3>
 <p>Below, the list of the APIs available on each data node through which collecting the data usage statistics.
-The APIs are divided into three categories: cross-project, project-specific and historical.</p>
+The APIs are divided into three categories: cross-project, project-specific and historical.
+<br>
 <br>http(s)://<host>:<port>/esgf-stats-api/cmip5/stats-by-space/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/cmip5/stats-by-dataset/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/cmip5/stats-by-experiment/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/cmip5/stats-by-model/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/cmip5/stats-by-variable/xml
+<br>
 <br>http(s)://<host>:<port>/esgf-stats-api/obs4mips/stats-by-space/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/obs4mips/stats-by-dataset/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/obs4mips/stats-by-realm/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/obs4mips/stats-by-source/xml
 <br>http(s)://<host>:<port>/esgf-stats-api/obs4mips/stats-by-variable/xml
+<br>
 <br>http(s)://<host>:<port>/esgf-stats-api/cross-project/stats-by-time/xml
-<br>http(s)://<host>:<port>/esgf-stats-api/cross-project/stats-by-space/xml
+<br>http(s)://<host>:<port>/esgf-stats-api/cross-project/stats-by-space/xml</p>
